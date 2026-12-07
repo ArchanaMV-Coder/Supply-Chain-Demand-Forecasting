@@ -1,0 +1,2 @@
+model,mae,rmse,training_sample_rows,validation_rows
+Random Forest Baseline,97.1281072506179,310.00156250660405,594832,26730

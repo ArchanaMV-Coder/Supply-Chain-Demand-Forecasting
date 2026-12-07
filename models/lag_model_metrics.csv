@@ -1,0 +1,2 @@
+model,mae,rmse,training_sample_rows,validation_rows,forecast_setup
+Random Forest with Historical Features,69.0419439888648,231.50364601133708,592337,26730,Rolling one-day-ahead; actual prior-day sales assumed available

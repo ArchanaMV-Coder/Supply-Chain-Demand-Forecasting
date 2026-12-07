@@ -1,0 +1,4 @@
+model,mae,rmse,mae_rank
+Random Forest with Historical Features,69.0419439888648,231.50364601133708,1
+Random Forest Baseline,97.1281072506179,310.00156250660405,2
+Average-sales benchmark,143.6369,506.7431,3

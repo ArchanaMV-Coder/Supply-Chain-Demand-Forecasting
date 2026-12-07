@@ -1,0 +1,33 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# Raw datasets
+data/raw/
+
+# Large processed training datasets
+data/processed/*.csv
+
+# Keep dashboard data and forecast outputs
+!data/processed/dashboard_daily_sales.csv
+!data/processed/dashboard_daily_family_sales.csv
+!data/processed/dashboard_daily_store_sales.csv
+!data/processed/recursive_forecasts.csv
+!data/processed/recursive_validation_metrics.csv
+
+# Exclude trained model binaries
+models/*.joblib
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+# Local backup
+dashboard/app_backup.py
